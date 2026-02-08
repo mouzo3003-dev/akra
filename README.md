@@ -1,0 +1,2 @@
+# akra
+yapay zeka
